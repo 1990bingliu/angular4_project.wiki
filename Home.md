@@ -27,34 +27,51 @@
   * TS安装(即compiler编译器的安装)指令 `$ npm install -g typescript` (实际上npm上安装的TS就是node的一个模块，该模块用于把TS代码转为js代码而已)
   * TS编译成js,指令 `$ tsc <fileName.ts>`
   ## 2、开发工具安装及环境搭建过程（Win下安装）
+  ### 1）angular-cli搭建angular项目
   1. 安装vs code
    下载地址:[vs code download](https://code.visualstudio.com/docs?start=true)
-  2. 安装git(查看git安装情况 `$ git version`)
-   下载地址:[git download](https://git-scm.com/downloads)
-  3. 安装node.js(npm集成在node中，自动安装) 
+  2. 安装node.js(npm集成在node中，自动安装) 
    下载地址:[node.js donwload](https://nodejs.org/zh-cn/)
-  4. 安装cnpm 
+  3. 安装cnpm 
    ```
    $ npm install -g cnpm --registry=https://registry.npm.taobao.org
    ```
-  5. 安装TypeScript
+  4. 安装TypeScript
    ```
    $ npm install -g typescript
    ```
    (查看ts的编译器compiler版本 `$ tsc -v`)
-  6. 安装Angular CLI (webpack默认集成在cli中)
+  5. 安装Angular CLI (webpack默认集成在cli中)
    ```
    $ npm install -g @angular/cli
    ```
    (angular cli是否安装成功 `$ ng -v`)
-  ## 3、开始angular项目创建
-  1.创建angular项目
+  6.创建angular项目
   ```
   $ ng new project-name
   ```
-  2.运行站点(默认localhost:4200)
+  7.运行站点(默认localhost:4200)
   ```
   $ cd project-name
   $ ng server
   ``` 
   (修改服务器运行地址及端口号 `$ ng server --ng server --host 0.0.0.0 --port 4201`)
+  ### 2）git下搭建angular项目
+  1. 安装git(查看git安装情况 `$ git version`)
+  下载地址:[git download](https://git-scm.com/downloads)
+  2. 安装node.js(自动安装npm)
+  3. 安装cnpm
+  4. 安装typescript
+  5. Git中克隆quickstart项目
+  ```
+  $ git clone https://github.com/angular/quickstart <ng4-quickstart>
+  ```
+  6. 安装项目所需要的依赖
+  ```
+  $ cd ./ng4-quickstart
+  $ npm i
+  7. 验证项目环境是否搭建成功
+  ```
+  $ npm start
+  ```
+  
