@@ -4,9 +4,11 @@
   ## 3、angular 与 vue 、react 对比区别
 # 二、angular 4.x 环境搭建
   ## 1、一些基本概念
-     ### 1) node.js
-     ### 2) npm
-     ### 3）angular-cli
-     ### 4）
+     node.js
+     Node.js 就是运行在服务端的 JavaScript。它是一个基于Chrome JavaScript 运行时建立的一个平台。Node.js是一个事件驱动I/O服务端JavaScript环境，基于Google的V8引擎，V8引擎执行Javascript的速度非常快，性能非常好。
+     npm、cnpm
+         NPM是随同NodeJS一起安装的包管理工具，能解决NodeJS代码部署上的很多问题。允许用户从NPM服务器下载别人编写的第三方包到本地使用。查看是否安装成功npm可以使用命令`npm -v`
+     ### angular-cli
+     ### 
   ## 2、环境搭建过程
   ## 3、开始angular项目创建
