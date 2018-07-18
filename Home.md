@@ -12,7 +12,8 @@
   * cnpm是国内服务器（淘宝镜像），安装组件是比较快，可以解决一些被禁npm国外组件。cnpm需要在安装完成npm的基础上安装，安装指令 `$ npm install -g cnpm --registry=https://registry.npm.taobao.org`
   * package.json是位于模块的目录下，用于定义包的属性的（`name:包名`;`homepage:包的关网`;`dependencies:包的依赖`;`main:包的主入口文件,require('moduleName')就会加载这个文件，默认值为模块根目录下面的index.js`;`repository:git或svn`）
   * **npm常用指令**
-  * 安装模块 `$ npm install <Module Name>` （安装指定版本模块 `$ npm install <Module Name>@2.2.1`）
+  * 安装模块 `$ npm install <Module Name>` (全局安装加 -g)
+  * 安装指定版本模块 `$ npm install <Module Name>@2.2.1`
   * 查看指定模块的所有可安装版本 `$ npm view <Module Name> versions`
   * 查看本地所有模块 `$ npm list` (查看全局模块应带参数 -g，查看指定模块信息 `$ npn list <Module Name>`)
   * 卸载模块 `$ npm uninstall <Module Name>`
