@@ -10,6 +10,7 @@
   ### **2）npm、cnpm**
   * npm是随同NodeJS一起安装的包管理工具，能解决NodeJS代码部署上的很多问题。允许用户从NPM服务器下载别人编写的第三方包到本地使用。查看是否安装成功npm可以使用命令`$ npm -v`
   * cnpm是国内服务器（淘宝镜像），安装组件是比较快，可以解决一些被禁npm国外组件。cnpm需要在安装完成npm的基础上安装，安装指令 `$ npm install -g cnpm --registry=https://registry.npm.taobao.org`
+  * package.json是位于模块的目录下，用于定义包的属性的（`name:包名`;`homepage:包的关网`;`dependencies:包的依赖`;`main:包的主入口文件,require('moduleName')就会加载这个文件，默认值为模块根目录下面的index.js`;`repository:git或svn`）
   * **npm常用指令**
   * 安装模块 `$ npm install <Module Name>`
   * 查看本地所有模块 `$ npm list` (查看全局模块应带参数 -g，查看指定模块信息 `$ npn list <Module Name>`)
@@ -17,5 +18,11 @@
   * 更新模块 `$ npm update <Module Name>`
   * 创建初始化一个模块 `$ npm init`
   ### **3）angular-cli**
+  *angular CLI是一个命令行接口(Command Line Interface)，angular开发的脚手架，用于实现angular自动化开发工作流程；用于创建angular应用程序
+  ### **4）TypeScript**
+  * TypeScript 是 JavaScript 的超集，扩展了 JavaScript 的语法，TypeScript这门语言是由微软和谷歌这两大公司在背后支持
+  * TS是ES6规范，是未来js的趋势，但，还有一些浏览器不支持，所在用TS开发的web应用后，需要编译成JS(compiler是就干这个的编译器)
+  * TS安装(即compiler编译器的安装)指令 `$ npm install -g typescript`
+  * TS编译成js,指令 `$ tsc <fileName.ts>`
   ## 2、环境搭建过程
   ## 3、开始angular项目创建
