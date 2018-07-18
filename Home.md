@@ -18,7 +18,7 @@
   * 更新模块 `$ npm update <Module Name>`
   * 创建初始化一个模块 `$ npm init`
   ### **3）angular-cli**
-  *angular CLI是一个命令行接口(Command Line Interface)，angular开发的脚手架，用于实现angular自动化开发工作流程；用于创建angular应用程序
+  *angular CLI是一个命令行接口(Command Line Interface)，angular开发的脚手架，用于实现angular自动化开发工作流程；用于创建angular应用程序 `$ npm install -g @angular/cli` (版本查看 `$ ng -v`)
   ### **4）TypeScript**
   * TypeScript 是 JavaScript 的超集，扩展了 JavaScript 的语法，TypeScript这门语言是由微软和谷歌这两大公司在背后支持
   * TS是ES6规范，是未来js的趋势，但，还有一些浏览器不支持，所在用TS开发的web应用后，需要编译成JS(compiler是就干这个的编译器)
