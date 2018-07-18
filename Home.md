@@ -10,7 +10,7 @@
   ### **2）npm、cnpm**
   * npm是随同NodeJS一起安装的包管理工具，能解决NodeJS代码部署上的很多问题。允许用户从NPM服务器下载别人编写的第三方包到本地使用。查看是否安装成功npm可以使用命令`$ npm -v`
   * cnpm是国内服务器（淘宝镜像），安装组件是比较快，可以解决一些被禁npm国外组件。cnpm需要在安装完成npm的基础上安装，安装指令 `$ npm install -g cnpm --registry=https://registry.npm.taobao.org`
-  * npm常用指令
+  * **npm常用指令**
   * 安装模块 `$ npm install <Module Name>`
   * 查看本地所有模块 `$ npm list` (查看全局模块应带参数 -g，查看指定模块信息 `$ npn list <Module Name>`)
   * 卸载模块 `$ npm uninstall <Module Name>`
