@@ -70,6 +70,7 @@
   ```
   $ cd ./ng4-quickstart
   $ npm i
+  ```
   7. 验证项目环境是否搭建成功
   ```
   $ npm start
