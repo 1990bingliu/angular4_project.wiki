@@ -27,6 +27,7 @@
   ## 2、环境搭建过程（Win下安装）
   ### 1）安装node.js(npm集成在node中，自动安装) 下载地址:[node.js donwload](https://nodejs.org/zh-cn/)
   ### 2）安装git，下载地址:[git download](https://git-scm.com/downloads)
+  ### 3）安装vs code，下载地址:[vs code download](https://code.visualstudio.com/docs?start=true)
   ### 2）安装cnpm `$ npm install -g cnpm --registry=https://registry.npm.taobao.org`
   ### 3）安装TypeScript `$ npm install -g typescript`
   ### 4）安装Angular CLI `$ npm install -g @angular/cli` (angular是否安装成功 `$ ng -v`)
