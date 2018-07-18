@@ -22,7 +22,11 @@
   ### **4）TypeScript**
   * TypeScript 是 JavaScript 的超集，扩展了 JavaScript 的语法，TypeScript这门语言是由微软和谷歌这两大公司在背后支持
   * TS是ES6规范，是未来js的趋势，但，还有一些浏览器不支持，所在用TS开发的web应用后，需要编译成JS(compiler是就干这个的编译器)
-  * TS安装(即compiler编译器的安装)指令 `$ npm install -g typescript`
+  * TS安装(即compiler编译器的安装)指令 `$ npm install -g typescript` (实际上npm上安装的TS就是node的一个模块，该模块用于把TS代码转为js代码而已)
   * TS编译成js,指令 `$ tsc <fileName.ts>`
   ## 2、环境搭建过程
+  ### 1）安装node.js(npm集成在node中，自动安装)
+  ### 2）安装cnpm `$ npm install -g cnpm --registry=https://registry.npm.taobao.org`
+  ### 3）安装TypeScript `$ npm install -g typescript`
+  ### 4
   ## 3、开始angular项目创建
