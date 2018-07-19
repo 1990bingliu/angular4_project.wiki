@@ -75,4 +75,14 @@
   ```
   $ npm start
   ```
+# 三、angular-CLI的常用辅助开发指令基本
+  ## 1、常用指令
+  * `ng generate class my-new-class`: 新建 class
+  * `ng generate component my-new-component`: 新建组件
+  * `ng generate directive my-new-directive:` 新建指令
+  * `ng generate enum my-new-enum`: 新建枚举
+  * `ng generate module my-new-module`: 新建模块
+  * `ng generate pipe my-new-pipe`: 新建管道
+  * `ng generate service my-new-service`: 新建服务
+
   
