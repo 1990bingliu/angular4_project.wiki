@@ -84,5 +84,8 @@
   * `ng generate module my-new-module`: 新建模块
   * `ng generate pipe my-new-pipe`: 新建管道
   * `ng generate service my-new-service`: 新建服务
-
-  
+  ## 2、指令使用示例
+  ### 1）创建一个新类
+  ```
+  $ ng generate class my-test-class
+  ```
