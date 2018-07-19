@@ -87,5 +87,10 @@
   ## 2、指令使用示例
   ### 1）创建一个新类
   ```
-  $ ng generate class my-test-class
+  $ ng generate class myTestClass
+  ```
+  该命令执行后，将在`src/app`目录下创建`my-test-class.ts`文件，该文件导出一个名为`myTestClass`的空类，该文件代码如下
+  ```
+  export class MyTestClass {
+  }
   ```
