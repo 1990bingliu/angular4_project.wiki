@@ -76,7 +76,7 @@
   $ npm start
   ```
 # 三、angular-CLI的常用辅助开发指令基本
-  ## 1、常用指令
+  ## 1、常用命令
   * `ng generate class my-new-class`: 新建 class
   * `ng generate component my-new-component`: 新建组件
   * `ng generate directive my-new-directive:` 新建指令
@@ -84,13 +84,23 @@
   * `ng generate module my-new-module`: 新建模块
   * `ng generate pipe my-new-pipe`: 新建管道
   * `ng generate service my-new-service`: 新建服务
-  ## 2、指令使用示例
+  ## 2、命令使用示例
   ### 1）创建一个新类
   ```
   $ ng generate class myTestClass
   ```
-  该命令执行后，将在`src/app`目录下创建`my-test-class.ts`文件，该文件导出一个名为`myTestClass`的空类，该文件代码如下
+  该命令执行后，将在`src/app`目录下创建`my-test-class.ts`文件，该文件导出一个名为`MyTestClass`的空类，该文件代码如下
   ```
   export class MyTestClass {
   }
   ```
+  ### 2）创建组件（创建一个选择器为`app-my-test-component`的组件）
+  ```
+  $ ng generate componet myTestComponent
+  ```
+  该命令执行后，将在`src/app`目录下创建一个`my-test-component`的目录，该目录包含：
+   * CSS样式
+   * HTML模板文件
+   * TypeScript文件
+   * Spec文件，包含组件相关的测试用例
+  同时，`MyTestComponentComponent`组件会被自动添加到最近的模块 `@NgModule` 装饰器的 `declarations`属性中
