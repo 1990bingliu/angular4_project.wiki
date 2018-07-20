@@ -104,3 +104,32 @@
    * TypeScript文件
    * Spec文件，包含组件相关的测试用例
   同时，`MyTestComponentComponent`组件会被自动添加到最近的模块 `@NgModule` 装饰器的 `declarations`属性中
+  ### 3) 创建模块
+  ```
+  $ ng generate module prosel
+  ```
+  该命令执行后，将在`src/app`目录下创建一个`prosel` 的目录，该目录下，`prosel.module.ts` 文件被创建。文件内容如下：
+  ```
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+
+@NgModule({
+  imports: [
+    CommonModule
+  ],
+  declarations: []
+})
+export class ProselModule { }
+  ```
+  注意，新增的模块默认不会被app引用，如需要在其它模块中导入新增的模块，可以该模块的`@NgModule` 的 `imports` 属性中，设定新增的模块，如下：
+```
+import { AdminModule } from './admin/admin.module';
+
+@NgModule({
+  // ...
+  imports: [
+    AdminModule
+  ]
+})
+export class AppModule { }
+```
